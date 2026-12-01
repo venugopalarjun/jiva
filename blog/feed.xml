@@ -7,6 +7,14 @@
   <description>One product manager, no code, building a fully-local Mac meeting assistant with AI, documented as it happens.</description>
   <language>en</language>
   <item>
+    <title>The neglected first five minutes</title>
+    <link>https://jiva.works/blog/the-neglected-first-five-minutes</link>
+    <guid isPermaLink="true">https://jiva.works/blog/the-neglected-first-five-minutes</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+    <category>What broke</category>
+    <description>I wrote onboarding as the boring part you get past. Then I watched real users bounce during permissions and downloads, before they ever reached the feature.</description>
+  </item>
+  <item>
     <title>Hold a key for two seconds</title>
     <link>https://jiva.works/blog/hold-a-key-for-two-seconds</link>
     <guid isPermaLink="true">https://jiva.works/blog/hold-a-key-for-two-seconds</guid>
